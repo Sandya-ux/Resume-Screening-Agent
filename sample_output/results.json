@@ -1,0 +1,42 @@
+[
+  {
+    "name": "\ufeffPriya Sharma",
+    "file": "priya_sharma.txt",
+    "tfidf_similarity": 100.0,
+    "tfidf_similarity_raw": 17.19,
+    "llm_fit_score": 100.0,
+    "final_score": 100.0,
+    "tier": "Strong Fit",
+    "rationale": "(offline fallback - no LLM call made) Batch-normalized TF-IDF similarity to the job description is 100.0/100. Overlapping key terms: integration, postgresql, kubernetes, pipelines, engineer, backend.",
+    "matched_requirements": [
+      "integration",
+      "postgresql",
+      "kubernetes",
+      "pipelines",
+      "engineer",
+      "backend"
+    ],
+    "gaps": [],
+    "provider": "offline"
+  },
+  {
+    "name": "\ufeffArjun Mehta",
+    "file": "arjun_mehta.txt",
+    "tfidf_similarity": 0.0,
+    "tfidf_similarity_raw": 9.87,
+    "llm_fit_score": 0.0,
+    "final_score": 0.0,
+    "tier": "Weak Fit",
+    "rationale": "(offline fallback - no LLM call made) Batch-normalized TF-IDF similarity to the job description is 0.0/100. Overlapping key terms: postgresql, platform, backend, docker, using, tests.",
+    "matched_requirements": [
+      "postgresql",
+      "platform",
+      "backend",
+      "docker",
+      "using",
+      "tests"
+    ],
+    "gaps": [],
+    "provider": "offline"
+  }
+]

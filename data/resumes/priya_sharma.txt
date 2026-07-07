@@ -1,0 +1,8 @@
+﻿Priya Sharma
+Senior Backend Engineer, 6 years experience
+
+Built and maintained REST APIs using Django REST Framework serving 2M+ requests/day.
+Deep experience with PostgreSQL, query optimization, and Redis caching.
+Led migration from monolith to microservices using Docker and Kubernetes on AWS.
+Mentored junior engineers, ran code reviews, wrote extensive unit and integration tests.
+Comfortable with CI/CD pipelines using GitHub Actions.

@@ -1,0 +1,8 @@
+﻿Arjun Mehta
+Backend Developer, 3 years experience
+
+Developed Flask-based REST APIs for an e-commerce platform.
+Worked with PostgreSQL and wrote SQL queries for reporting features.
+Used Git for version control and participated in sprint planning.
+Some exposure to Docker for local development environments.
+Wrote unit tests using pytest.

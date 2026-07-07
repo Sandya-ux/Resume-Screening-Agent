@@ -1,0 +1,18 @@
+﻿Backend Software Engineer (Python)
+
+We are looking for a Backend Software Engineer to join our platform team.
+
+Responsibilities:
+- Design and build REST APIs using Python
+- Work with PostgreSQL and Redis
+- Write unit and integration tests
+- Collaborate with frontend and DevOps teams
+- Optimize application performance and scalability
+
+Requirements:
+- 3+ years of experience with Python
+- Experience with Django or Flask
+- Familiarity with REST API design
+- Experience with SQL databases (PostgreSQL preferred)
+- Understanding of Git and CI/CD pipelines
+- Bonus: experience with Docker, AWS, or Kubernetes
